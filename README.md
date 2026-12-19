@@ -1,13 +1,11 @@
 # robot-baking-bread
 
 [![make.fun · u-bryanphan-one-image-a-friendly-robot-trying-to-bake-febbcbef](https://make.fun/badge/u-bryanphan-one-image-a-friendly-robot-trying-to-bake-febbcbef.svg)](https://make.fun/bounty/u-bryanphan-one-image-a-friendly-robot-trying-to-bake-febbcbef?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-one-image-a-friendly-robot-trying-to-bake-febbcbef)
-[![rank](https://make.fun/badge/u-bryanphan-one-image-a-friendly-robot-trying-to-bake-febbcbef/h74639893-dev/makes/rank.svg)](https://make.fun/bounty/u-bryanphan-one-image-a-friendly-robot-trying-to-bake-febbcbef/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-one-image-a-friendly-robot-trying-to-bake-febbcbef)
-[![reward](https://make.fun/badge/u-bryanphan-one-image-a-friendly-robot-trying-to-bake-febbcbef/h74639893-dev/makes/reward.svg)](https://make.fun/bounty/u-bryanphan-one-image-a-friendly-robot-trying-to-bake-febbcbef?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-one-image-a-friendly-robot-trying-to-bake-febbcbef)
 
-A tiny, earnest kitchen robot dusted in flour, proudly holding a hilariously
-lopsided sourdough loaf. One square 1024x1024 picture, generated with an AI
-image model from a Pixar-style 3D concept-art prompt, then compressed to a
-JPEG under the 1 MiB gate.
+A cheerful kitchen robot in a chef hat and apron, proudly holding a tray
+with a golden loaf in a warm morning kitchen. One square 1024x1024 picture,
+drawn entirely in code with PIL (see draw_robot.py), supersampled for
+smooth edges.
 
 ## Run it
 
